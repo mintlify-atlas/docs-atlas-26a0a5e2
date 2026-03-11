@@ -1,0 +1,161 @@
+{
+  "projectType": "cli-tool",
+  "projectName": "Varlock",
+  "projectDescription": "AI-safe .env files with schemas for agents and secrets management for humans",
+  "theme": "aspen",
+  "primaryColor": "#b5292a",
+  "lightColor": "#dc949c",
+  "darkColor": "#ddd2d2",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/env-spec",
+              "concepts/schema-syntax",
+              "concepts/validation-types",
+              "concepts/env-expansion",
+              "concepts/plugins"
+            ]
+          },
+          {
+            "group": "CLI Commands",
+            "pages": [
+              "commands/overview",
+              "commands/init",
+              "commands/load",
+              "commands/run",
+              "commands/scan",
+              "commands/encrypt",
+              "commands/login",
+              "commands/typegen",
+              "commands/doctor"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/ai-safe-config",
+              "guides/security-scanning",
+              "guides/docker",
+              "guides/ci-cd",
+              "guides/migration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Plugins",
+        "groups": [
+          {
+            "group": "Plugin System",
+            "pages": [
+              "plugins/overview",
+              "plugins/creating-plugins"
+            ]
+          },
+          {
+            "group": "Secret Managers",
+            "pages": [
+              "plugins/1password",
+              "plugins/aws-secrets",
+              "plugins/azure-key-vault",
+              "plugins/bitwarden",
+              "plugins/google-secret-manager",
+              "plugins/infisical",
+              "plugins/pass"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Integrations",
+        "groups": [
+          {
+            "group": "Framework Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/astro",
+              "integrations/nextjs",
+              "integrations/vite"
+            ]
+          },
+          {
+            "group": "Runtime API",
+            "pages": [
+              "integrations/runtime-env",
+              "integrations/auto-load",
+              "integrations/log-redaction",
+              "integrations/leak-prevention"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core API",
+            "pages": [
+              "api/env-graph",
+              "api/exports",
+              "api/types"
+            ]
+          },
+          {
+            "group": "@env-spec Parser",
+            "pages": [
+              "api/parser/overview",
+              "api/parser/classes",
+              "api/parser/resolver"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI-safe config with schema-based .env files",
+    "Proactive secret leak scanning with git hooks",
+    "Runtime log redaction and leak prevention",
+    "Type validation and coercion with IntelliSense",
+    "Multi-environment management with auto .env.* loading",
+    "Secret manager plugins (1Password, AWS, Azure, GCP, Bitwarden, Infisical)",
+    "Framework integrations (Astro, Next.js, Vite)",
+    "CLI commands for initialization, validation, and execution",
+    "@env-spec parser for JSDoc-style .env schemas",
+    "Encrypted secrets support",
+    "Docker and CI/CD ready"
+  ],
+  "publicApiSurface": [
+    "varlock init",
+    "varlock load",
+    "varlock run",
+    "varlock scan",
+    "varlock encrypt",
+    "varlock login",
+    "varlock typegen",
+    "varlock doctor",
+    "load()",
+    "getBuildTimeReplacements()",
+    "ENV",
+    "patchGlobalConsole()",
+    "patchGlobalResponse()",
+    "patchGlobalServerResponse()",
+    "createDebug()",
+    "EnvGraph",
+    "loadEnvGraph()",
+    "DotEnvFileDataSource"
+  ]
+}
